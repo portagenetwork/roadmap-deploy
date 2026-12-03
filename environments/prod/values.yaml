@@ -1,10 +1,10 @@
 ---
 app:
   image:
-    tag: "5.0.0-app"
+    tag: "6.0.0-app"
 assets:
   image:
-    tag: "5.0.0-assets"
+    tag: "6.0.0-assets"
 storage:
   cephfs:
     volumes:
