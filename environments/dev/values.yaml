@@ -4,10 +4,10 @@ global:
     prefix: dev
 app:
   image:
-    tag: "4.11.0-dev.1-app"
+    tag: "6.1.0-dev.2-app"
 assets:
   image:
-    tag: "4.11.0-dev.1-assets"
+    tag: "6.1.0-dev.2-assets"
 ingress:
   certManager:
     issuer: "letsencrypt-dev-cloudflare"
@@ -23,4 +23,5 @@ storage:
         path: "/volumes/_nogroup/b2f2d190-3db0-4ada-96db-e05d000e4af0"
 config:
   environment:
+    dataciteShoulder: '10.83996' # TODO: Move to base values; only prod will require an override.
     rollbarEnv: arbutus-dev

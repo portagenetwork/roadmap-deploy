@@ -14,10 +14,10 @@ spec:
   sources:
     - ref: values
       repoURL: https://github.com/portagenetwork/roadmap-deploy.git
-      targetRevision: feat/datacite-minting
+      targetRevision: main
     - path: environments/dev/sealed-secrets
       repoURL: https://github.com/portagenetwork/roadmap-deploy.git
-      targetRevision: feat/datacite-minting
+      targetRevision: main
     - helm:
         ignoreMissingValueFiles: true
         releaseName: dmp-roadmap-dev
