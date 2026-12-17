@@ -1,4 +1,9 @@
 ---
+config:
+  environment:
+    dataciteMintingBaseUrl: 'https://api.datacite.org'
+    dataciteShoulder: '10.83223'
+
 app:
   image:
     tag: "6.0.1-app"

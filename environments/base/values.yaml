@@ -11,6 +11,7 @@ config:
     smtpAddress: mail-relay-east.computecanada.ca
     smtpDomain: dmp-pgd.ca
   environment:
+    dataciteShoulder: '10.83996' # Non-prod default; override in prod/values.yaml
     rollbarEnv: arbutus
 
 app:
