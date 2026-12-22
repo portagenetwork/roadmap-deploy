@@ -26,7 +26,7 @@ spec:
           - $values/environments/prod/values.yaml
       path: charts/dmp-roadmap
       repoURL: https://github.com/portagenetwork/roadmap.git
-      targetRevision: deployment-portage
+      targetRevision: fix/helm-allow-zero-app-replicas
   syncPolicy:
     # automated:
     #   prune: true
