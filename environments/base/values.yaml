@@ -14,6 +14,7 @@ config:
     rollbarEnv: arbutus
 
 app:
+  replicas: 0
   envFrom:
     - secretRef:
         name: dmp-roadmap-db
@@ -21,6 +22,9 @@ app:
         name: dmp-roadmap-devise-secrets
     - secretRef:
         name: dmp-roadmap-integrations
+
+assets:
+  replicas: 0
 
 cronjobs:
   translationSync:
